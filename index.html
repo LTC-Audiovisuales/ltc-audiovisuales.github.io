@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Analizador de Luz – EL Zone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <h1 class="app-title">Analizador de Luz – EL Zone</h1>
+    </div>
+    <div class="topbar-right">
+      <label class="file-button">
+        <span>📂 Seleccionar imagen...</span>
+        <input id="imageInput" type="file" accept="image/*" />
+      </label>
+
+      <button id="calibrationBtn" class="secondary-button">
+        🎛️ Imagen de calibración (0–100 IRE)
+      </button>
+
+      <span id="fileName" class="filename"></span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- Columna de imagen original -->
+    <section class="panel panel-original">
+      <h2 class="panel-title">Imagen original</h2>
+      <div class="panel-body">
+        <canvas id="originalCanvas"></canvas>
+      </div>
+    </section>
+
+    <!-- Columna de análisis -->
+    <section class="panel panel-analysis">
+      <div class="panel-header">
+        <h2 class="panel-title">Salida de análisis</h2>
+        <div class="mode-toggle">
+          <button id="modeElZone" class="mode-button active">EL Zone</button>
+          <button id="modeWaveform" class="mode-button">Waveform</button>
+        </div>
+      </div>
+
+      <div class="panel-body analysis-body">
+        <canvas id="analysisCanvas"></canvas>
+
+        <div id="waveformControls" class="waveform-controls">
+          <label for="waveformMode">Modo:</label>
+          <select id="waveformMode">
+            <option value="luma">Luminancia</option>
+            <option value="rgb">RGB Parade</option>
+          </select>
+        </div>
+
+        <div id="zoneScale" class="zone-scale"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo" aria-hidden="true">
+        <svg viewBox="0 0 40 40">
+          <circle cx="20" cy="20" r="19" />
+          <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle">
+            LTC
+          </text>
+        </svg>
+      </div>
+      <div class="footer-text">
+        <div>© 2025 Luciano Tambella Caruso — <span class="footer-brand">LTC Audiovisuales</span></div>
+        <div>
+          Herramienta educativa de análisis de luz (EL Zone + Waveform) · 
+          <a href="https://www.instagram.com/ltcaudiovisuales" target="_blank" rel="noopener noreferrer">
+            @ltcaudiovisuales
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

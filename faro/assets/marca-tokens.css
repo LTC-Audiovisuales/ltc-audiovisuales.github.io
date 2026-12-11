@@ -1,0 +1,60 @@
+/* FARO. Cargar IBM Plex desde fuentes de proyecto. El wordmark es SVG. */
+:root, [data-faro-theme="claro"] {
+  --faro-fondo: #FFFFFF;
+  --faro-panel: #F8F3EF;
+  --faro-texto: #201B21;
+  --faro-secundario: #5D5059;
+  --faro-borde: #DCD1D7;
+  --faro-accion: #704259;
+  --faro-texto-accion: #FFFFFF;
+  --faro-enlace: #704259;
+  --faro-foco: #704259;
+}
+[data-faro-theme="oscuro"] {
+  --faro-fondo: #1C1B1A;
+  --faro-panel: #252422;
+  --faro-texto: #E6E2DA;
+  --faro-secundario: #B8B1A9;
+  --faro-borde: #61565C;
+  --faro-accion: #F28754;
+  --faro-texto-accion: #1C1B1A;
+  --faro-enlace: #F28754;
+  --faro-foco: #F28754;
+}
+:root {
+  --faro-sans: "IBM Plex Sans", sans-serif;
+  --faro-mono: "IBM Plex Mono", monospace;
+  --faro-h1-size: clamp(2rem, 5vw, 3rem);
+  --faro-h1-line: 1.12;
+  --faro-h1-weight: 600;
+  --faro-h2-size: clamp(1.5rem, 3vw, 2rem);
+  --faro-h2-line: 1.2;
+  --faro-h2-weight: 600;
+  --faro-h3-size: 1.375rem;
+  --faro-h3-line: 1.27;
+  --faro-h3-weight: 600;
+  --faro-cuerpo-size: 1rem;
+  --faro-cuerpo-line: 1.5;
+  --faro-cuerpo-weight: 400;
+  --faro-descripcion-size: .875rem;
+  --faro-descripcion-line: 1.43;
+  --faro-descripcion-weight: 400;
+  --faro-meta-size: .75rem;
+  --faro-meta-line: 1.5;
+  --faro-meta-weight: 500;
+  --faro-control-size: .875rem;
+  --faro-control-line: 1.43;
+  --faro-control-weight: 500;
+}
+.faro-page { background: var(--faro-fondo); color: var(--faro-texto); font: var(--faro-cuerpo-weight) var(--faro-cuerpo-size)/var(--faro-cuerpo-line) var(--faro-sans); }
+.faro-h1 { font: var(--faro-h1-weight) var(--faro-h1-size)/var(--faro-h1-line) var(--faro-sans); }
+.faro-h2 { font: var(--faro-h2-weight) var(--faro-h2-size)/var(--faro-h2-line) var(--faro-sans); }
+.faro-h3 { font: var(--faro-h3-weight) var(--faro-h3-size)/var(--faro-h3-line) var(--faro-sans); }
+.faro-descripcion { font: var(--faro-descripcion-weight) var(--faro-descripcion-size)/var(--faro-descripcion-line) var(--faro-sans); }
+.faro-meta { font: var(--faro-meta-weight) var(--faro-meta-size)/var(--faro-meta-line) var(--faro-sans); }
+.faro-control { font: var(--faro-control-weight) var(--faro-control-size)/var(--faro-control-line) var(--faro-sans); }
+.faro-descripcion, .faro-meta { color: var(--faro-secundario); }
+.faro-link { color: var(--faro-enlace); text-decoration: underline; }
+.faro-cta { color: var(--faro-texto-accion); background: var(--faro-accion); }
+.faro-page :focus-visible { outline: 2px solid var(--faro-foco); outline-offset: 3px; }
+.faro-valor { font-family: var(--faro-mono); font-variant-numeric: tabular-nums; }

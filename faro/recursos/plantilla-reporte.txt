@@ -1,0 +1,18 @@
+FARO — reporte de error
+
+Producto y versión exacta:
+Sistema operativo y arquitectura:
+Host y versión (para plugins VST3):
+Interfaz de audio y driver (si corresponde):
+
+Pasos para reproducir:
+1.
+2.
+3.
+
+Resultado esperado:
+Resultado observado y mensaje exacto:
+Frecuencia:
+¿Ocurre con una sesión de prueba sin material privado?:
+
+Antes de compartir, quitá nombres de clientes, archivos confidenciales, rutas personales y credenciales.

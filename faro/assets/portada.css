@@ -1,0 +1,119 @@
+@import url("./marca-tokens.css");
+@font-face{font-family:FaroPlexActual;src:url(PlexSansRegular.ttf) format("truetype");font-weight:400;font-display:swap}
+#faro-portada{--night:#17101f;--night2:#1e1626;--dusk:#341328;--magenta:#731937;--light:#fea40b;--light2:#fed10f;--text:#ece6da;--muted:#a79fa6;--line:rgba(236,230,218,.15);--plex:FaroPlexActual,"IBM Plex Sans",system-ui,sans-serif;--data:"IBM Plex Mono",Consolas,monospace;font:400 16px/1.55 var(--plex);color:var(--text)}
+#faro-portada *,#faro-portada *::before,#faro-portada *::after{box-sizing:border-box}
+#faro-portada h1,#faro-portada h2,#faro-portada h3,#faro-portada p,#faro-portada figure,#faro-portada dl,#faro-portada dd{margin:0}
+#faro-portada h1,#faro-portada h2,#faro-portada h3{font-weight:600;letter-spacing:-.029em;line-height:1.14;color:var(--text)}
+#faro-portada a{color:inherit;text-underline-offset:.22em}
+#faro-portada a:focus-visible,#faro-portada summary:focus-visible{outline:2px solid var(--light2);outline-offset:3px}
+#faro-portada .site{background:var(--night);color:var(--text);color-scheme:dark}
+#faro-portada .wrap{width:min(100%,1180px);margin-inline:auto;padding-inline:clamp(16px,4.5%,44px)}
+#faro-portada header{border-bottom:1px solid var(--line)}
+#faro-portada .bar{display:flex;gap:10px 26px;align-items:center;justify-content:space-between;min-height:61px;padding-block:5px}
+#faro-portada .brand{display:flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;flex:none}
+#faro-portada .brand-icon{width:30px;height:30px;display:block}
+#faro-portada .mark{width:59px;height:auto;display:block}
+#faro-portada nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 clamp(13px,2.55vw,26px);font-size:15px}
+#faro-portada nav a,#faro-portada .link{display:inline-flex;align-items:center;min-height:44px}
+#faro-portada nav a{text-decoration:none;color:var(--muted)}
+#faro-portada nav a:hover{color:var(--text);text-decoration:underline}
+#faro-portada .hero{overflow:hidden;padding-top:clamp(36px,7vw,76px)}
+#faro-portada .hero .copy{max-width:47rem}
+#faro-portada .hero h1{font-size:clamp(35px,6.55vw,65px);line-height:1.07;letter-spacing:-.038em;text-wrap:balance}
+#faro-portada .hero .lead{font-size:clamp(16px,2.05vw,20px);color:var(--muted);max-width:39rem;margin-top:16px}
+#faro-portada .actions{display:flex;flex-wrap:wrap;align-items:center;gap:5px 19px;margin-top:19px}
+#faro-portada .primary{display:inline-flex;align-items:center;min-height:46px;background:var(--light);color:#1a1208;padding:9px 17px;font-weight:600;text-decoration:none;border-radius:3px}
+#faro-portada .primary:hover{background:var(--light2)}
+#faro-portada .link:hover{color:var(--light2)}
+#faro-portada .spec{font:400 .84rem/1.5 var(--data);color:var(--muted);margin-top:11px}
+#faro-portada .stage{position:relative;isolation:isolate;margin-top:clamp(24px,5.5vw,57px)}
+#faro-portada .stage::before{content:"";position:absolute;z-index:-1;inset:-13% -17% 0;pointer-events:none;background:radial-gradient(ellipse 52% 56% at 51% 42%,rgba(115,25,55,.82) 0%,rgba(52,19,40,.8) 53%,transparent 99%)}
+#faro-portada .shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+#faro-portada .stage .shot{border:0;border-radius:3px 3px 0 0}
+#faro-portada .stage{max-width:840px;margin-inline:auto}
+#faro-portada figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+#faro-portada .stage figcaption{padding-bottom:13px}
+#faro-portada .section{padding-block:clamp(29px,5.75vw,62px)}
+#faro-portada .section-alt{background:var(--night2);border-block:1px solid var(--line)}
+#faro-portada .section p{color:var(--muted);margin-top:9px}
+#faro-portada .section h2{font-size:clamp(27px,4.5vw,44px);text-wrap:balance}
+#faro-portada .section h3{font-size:clamp(20px,3vw,29px)}
+#faro-portada .section .intro{max-width:43rem;margin-bottom:26px}
+#faro-portada .feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:clamp(15px,4.8vw,49px)}
+#faro-portada .feature+.feature{margin-top:clamp(22px,5.8vw,59px)}
+#faro-portada .feature.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+#faro-portada .feature.flip .text-block{order:2}
+#faro-portada .feature.project-note{display:block;max-width:43rem}
+#faro-portada .small-data{font:400 .78rem/1.5 var(--data);color:var(--muted);margin-top:12px}
+#faro-portada .uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:20px;border-top:1px solid var(--line)}
+#faro-portada .uses article{padding:13px 13px 0 0}
+#faro-portada .uses article+article{border-left:1px solid var(--line);padding-left:13px}
+#faro-portada .uses h3{font-size:18px}
+#faro-portada .uses p{font-size:15px;margin-top:5px}
+#faro-portada .plug-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 23px;margin-top:16px}
+#faro-portada .plug{border-top:1px solid var(--line);padding-top:13px}
+#faro-portada .plug h3{font-size:19px}
+#faro-portada .plug p{font-size:15px;margin-top:4px}
+#faro-portada .plugin-view{margin-top:1.15rem;max-width:36rem}
+#faro-portada .teach,#faro-portada .release-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:12px 34px}
+#faro-portada .teach p:first-child,#faro-portada .release-grid dl{margin-top:0}
+#faro-portada .faq{max-width:48rem;margin-top:18px;border-top:1px solid var(--line)}
+#faro-portada details{border-bottom:1px solid var(--line)}
+#faro-portada summary{min-height:44px;cursor:pointer;padding:10px 0}
+#faro-portada details p{margin-top:0;padding-bottom:12px}
+#faro-portada .release-grid dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;border:1px solid var(--line);padding:14px 16px;border-radius:3px;font:400 .83rem/1.5 var(--data)}
+#faro-portada .release-grid dt{color:var(--muted)}
+#faro-portada .release-grid dd{min-width:0}
+#faro-portada footer{border-top:1px solid var(--line);padding-block:19px 23px;font-size:14px;color:var(--muted)}
+#faro-portada .foot{display:flex;flex-wrap:wrap;gap:2px 18px;justify-content:space-between;align-items:center}
+#faro-portada .foot nav{font-size:14px}
+@media(max-width:700px){
+#faro-portada .feature,#faro-portada .feature.flip{grid-template-columns:1fr}
+#faro-portada .feature.flip .text-block{order:0}
+#faro-portada .feature+.feature{border-top:1px solid var(--line);padding-top:17px}
+#faro-portada .uses{grid-template-columns:repeat(2,minmax(0,1fr))}
+#faro-portada .uses article:nth-child(3){border-left:0;padding-left:0}
+#faro-portada .uses article:nth-child(n+3){border-top:1px solid var(--line);margin-top:11px}
+#faro-portada .teach,#faro-portada .release-grid{grid-template-columns:1fr}
+}
+@media(max-width:475px){
+#faro-portada .bar{flex-wrap:wrap;gap:0 12px}
+#faro-portada nav{justify-content:flex-start;font-size:14px;gap:0 13px}
+#faro-portada .actions{gap:2px 14px}
+#faro-portada .plug-list{grid-template-columns:1fr}
+}
+
+body.portada{margin:0;background:#17101f}
+#faro-portada .skip{position:fixed;z-index:8;inset:.75rem auto auto .75rem;transform:translateY(-180%);padding:.65rem .9rem;background:var(--text);color:var(--night)}
+#faro-portada .skip:focus{transform:none}
+#faro-portada #faro-maq-descarga{scroll-margin-top:1rem}
+
+
+/* Kit FARO: los contornos del wordmark no dependen de una fuente instalada. */
+#faro-portada{--text:#FEEADF;--light:#F28754;--light2:#F0926D}
+#faro-portada .identity{display:block;width:112px;height:auto}
+#faro-portada .feature{align-items:start}
+#faro-portada .faro-feature-detail{width:min(100%,30rem)}
+#faro-portada .faro-tool-media img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px}
+#faro-portada .faro-tool-title,#faro-portada .faro-tool-note{display:block}
+#faro-portada .faro-tool-title{color:var(--text)}
+#faro-portada .plugin-names{display:flex;flex-wrap:wrap;gap:.4rem 1.7rem;padding-inline-start:1.1rem}
+
+
+@font-face{font-family:FaroPlexActual;src:url(PlexSansMedium.ttf) format("truetype");font-weight:500 700;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(PlexMonoRegular.ttf) format("truetype");font-weight:400;font-display:swap}
+
+/* Roles del kit. El marfil queda en la firma, no en la superficie. */
+#faro-portada{--night:var(--faro-fondo);--night2:var(--faro-panel);--text:var(--faro-texto);--muted:var(--faro-secundario);--line:var(--faro-borde);--light:var(--faro-accion);--light2:#F0926D}
+#faro-portada .hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.12}
+#faro-portada .section h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2}
+#faro-portada .section h3{font-size:1.375rem;line-height:1.27}
+#faro-portada footer .footer-identity{margin-right:1rem}
+#faro-portada .primary{color:var(--faro-texto-accion)}
+#faro-portada .link{color:var(--faro-enlace)}
+#faro-portada .stage::before{background:radial-gradient(ellipse 52% 56% at 51% 42%,rgba(158,21,56,.42),rgba(112,66,89,.17) 58%,transparent 99%)}
+
+#faro-portada .ecosistema-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+#faro-portada .ecosistema-grid article{padding-top:.9rem;border-top:1px solid var(--line)}
+#faro-portada .ecosistema-grid p{margin:.6rem 0 .25rem}
+@media(max-width:650px){#faro-portada .ecosistema-grid{grid-template-columns:1fr;gap:1rem}}

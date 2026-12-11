@@ -41,3 +41,8 @@ Revisá los archivos antes de compartirlos. Quitá nombres de clientes, rutas
 personales, credenciales y cualquier dato ajeno al problema. No envíes la
 sesión ni sus medios salvo que puedas reproducir el problema con material
 propio y tengas permiso para compartirlo.
+
+Consentimiento para este envío
+[ ] Autorizo a LTC Audiovisuales a usar los datos que elegí incluir en este
+    reporte para investigar y corregir el problema. Enviar un reporte es
+    voluntario. No hace falta para usar FARO.
